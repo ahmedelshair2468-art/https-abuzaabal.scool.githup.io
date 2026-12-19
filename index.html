@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>طلاب البكالوريا - مدرسة أبو زعبل الثانوية المشتركة</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="main-header">
+
+    <div class="logo-area">
+        <h1>🎓 طلاب البكالوريا - مدرسة أبو زعبل الثانوية المشتركة</h1>
+        <p>صرح العلم والجمال والحدائق الغنّاء</p>
+    </div>
+
+    <nav class="quick-nav">
+        <button onclick="loadPage(1)">الرئيسية</button>
+        <button onclick="loadPage(2)">حدائق المدرسة</button>
+        <button onclick="loadPage(3)">المعامل والفصول</button>
+        <button onclick="loadPage(4)">الأنشطة الطلابية</button>
+        <button onclick="toggleDirectory()">دليل الـ120 صفحة ☰</button>
+    </nav>
+
+</header>
+
+<section class="welcome-banner">
+
+    <img src="images/school-garden.png" alt="فناء المدرسة">
+
+    <div class="banner-overlay">
+        <h2>🎓 نحو مستقبل مشرق لطلاب البكالوريا</h2>
+        <p>معاً نحو العلم والتفوق والإبداع</p>
+
+        <button class="primary-btn" onclick="loadPage(2)">
+            اكتشف حدائق المدرسة
+        </button>
+    </div>
+
+</section>
+
+<aside id="pages-directory" class="directory-drawer hidden">
+
+    <div class="drawer-header">
+        <h3>📚 دليل صفحات المدرسة (120 صفحة)</h3>
+
+        <button class="close-btn" onclick="toggleDirectory(false)">
+            ✖ إغلاق
+        </button>
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="search"
+            id="page-search"
+            placeholder="ابحث باسم الصفحة أو رقمها..."
+            autocomplete="off"
+        >
+
+        <button onclick="clearSearch()">مسح ✖</button>
+
+    </div>
+
+    <p id="search-count" class="search-count">
+        جميع الصفحات
+    </p>
+
+    <div id="links-container" class="links-grid"></div>
+
+    <p id="no-results" class="no-results hidden">
+        لا توجد صفحات مطابقة لبحثك.
+    </p>
+
+</aside>
+
+<main id="app-content" class="page-container"></main>
+
+<div class="pagination-bar">
+
+    <button id="prev-btn" onclick="changePage(-1)">
+        ⬅ الصفحة السابقة
+    </button>
+
+    <span id="page-indicator">صفحة 1 من 120</span>
+
+    <button id="next-btn" onclick="changePage(1)">
+        الصفحة التالية ➡
+    </button>
+
+</div>
+
+<footer class="colorful-footer">
+    <p>جميع الحقوق محفوظة © طلاب البكالوريا - مدرسة أبو زعبل الثانوية المشتركة</p>
+    <p>العلم والعمل والأخلاق طريقنا للمستقبل</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
